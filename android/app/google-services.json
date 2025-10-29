@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "965372421112",
+    "project_id": "mcs-acsl-60a4c",
+    "storage_bucket": "mcs-acsl-60a4c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:965372421112:android:d42d9177aa5fbde217ec0d",
+        "android_client_info": {
+          "package_name": "com.example.bab23"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcNoWaTUW5pFd3t0bCE-_zzhZ0q-gO6iI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
